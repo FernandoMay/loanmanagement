@@ -1,1 +1,10 @@
+# Flutter
+.dart_tool/
+build/
+*.iml
+.idea/
+.metadata
+.DS_Store
+
+# Node
 node_modules
